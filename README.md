@@ -1,2 +1,2 @@
 # CRAFTS-ULTIMATE-TOOLKIT
-A versatile item and recipe browser toolkit for Minecraft Forge 1.20.1, featuring favorites collections, crafting planner and inventory tools.
+Универсальный набор инструментов для просмотра предметов и рецептов в Minecraft Forge 1.20.1, включающий избранные коллекции, планировщик крафта и инструменты для управления инвентарем.
